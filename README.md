@@ -1,16 +1,24 @@
-## Hi there 👋
+I'm a Computer Engineering student interested in Cybersecurity and software development.
 
-<!--
-**berkeuzunn2/berkeuzunn2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently building my technical foundation through programming, hands-on labs, research, and practical projects.
 
-Here are some ideas to get you started:
+My goal is to develop strong problem-solving skills and gain practical experience in cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Current Focus
+
+- Learning **C** programming
+- Learning **Python** for automation and security-related projects
+- Improving my knowledge of computer networks and operating systems
+- Exploring web application security
+- Practicing through cybersecurity labs and CTF challenges
+
+This GitHub profile is where I document my learning journey and share practical work.
+
+Here you'll find:
+
+- Cybersecurity lab notes and documentation
+- CTF solutions and write-ups
+- Small security-focused tools
+- Network and security analysis reports
+- Programming projects
+
